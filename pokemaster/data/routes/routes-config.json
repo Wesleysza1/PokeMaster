@@ -1,0 +1,27 @@
+{
+  "routes": [
+    {
+      "id": "route-1",
+      "name": "Rota 1",
+      "background": "route-1.png",
+      "encounters": [
+        { "pokemonId": 16, "name": "pidgey", "weight": 50 },
+        { "pokemonId": 19, "name": "rattata", "weight": 45 },
+        { "pokemonId": 25, "name": "pikachu", "weight": 5 }
+      ],
+      "levelRange": [2, 5]
+    },
+    {
+      "id": "route-2",
+      "name": "Rota 2",
+      "background": "route-2.png",
+      "encounters": [
+        { "pokemonId": 10, "name": "caterpie", "weight": 40 },
+        { "pokemonId": 13, "name": "weedle", "weight": 40 },
+        { "pokemonId": 16, "name": "pidgey", "weight": 20 }
+      ],
+      "levelRange": [4, 7]
+    }
+  ],
+  "starters": [1, 4, 7] 
+}

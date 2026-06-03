@@ -1,0 +1,6479 @@
+{
+  "pokemon": [
+    {
+      "id": 1,
+      "name": "bulbasaur",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 49,
+        "defense": 49,
+        "spAtk": 65,
+        "spDef": 65,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 7,
+          "moveId": "leech-seed"
+        },
+        {
+          "level": 13,
+          "moveId": "vine-whip"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ivysaur",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 62,
+        "defense": 63,
+        "spAtk": 80,
+        "spDef": 80,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/2.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "leech-seed"
+        },
+        {
+          "level": 13,
+          "moveId": "vine-whip"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "venusaur",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 83,
+        "spAtk": 100,
+        "spDef": 100,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "vine-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "leech-seed"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "charmander",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 39,
+        "attack": 52,
+        "defense": 43,
+        "spAtk": 60,
+        "spDef": 50,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/4.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 9,
+          "moveId": "ember"
+        },
+        {
+          "level": 13,
+          "moveId": "smokescreen"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "charmeleon",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 58,
+        "attack": 64,
+        "defense": 58,
+        "spAtk": 80,
+        "spDef": 65,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/5.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        },
+        {
+          "level": 13,
+          "moveId": "smokescreen"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "charizard",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "spAtk": 109,
+        "spDef": 85,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "squirtle",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 44,
+        "attack": 48,
+        "defense": 65,
+        "spAtk": 50,
+        "spDef": 64,
+        "speed": 43
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 8,
+          "moveId": "bubble"
+        },
+        {
+          "level": 15,
+          "moveId": "water-gun"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "wartortle",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 59,
+        "attack": 63,
+        "defense": 80,
+        "spAtk": 65,
+        "spDef": 80,
+        "speed": 58
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/8.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 15,
+          "moveId": "water-gun"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "blastoise",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 79,
+        "attack": 83,
+        "defense": 100,
+        "spAtk": 85,
+        "spDef": 105,
+        "speed": 78
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "caterpie",
+      "types": [
+        "bug"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 30,
+        "defense": 35,
+        "spAtk": 20,
+        "spDef": 20,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "string-shot"
+        },
+        {
+          "level": 15,
+          "moveId": "bug-bite"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "metapod",
+      "types": [
+        "bug"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 20,
+        "defense": 55,
+        "spAtk": 25,
+        "spDef": 25,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/11.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "harden"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "butterfree",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 45,
+        "defense": 50,
+        "spAtk": 90,
+        "spDef": 80,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/12.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "harden"
+        },
+        {
+          "level": 15,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "weedle",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 35,
+        "defense": 30,
+        "spAtk": 20,
+        "spDef": 20,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/13.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "poison-sting"
+        },
+        {
+          "level": 1,
+          "moveId": "string-shot"
+        },
+        {
+          "level": 15,
+          "moveId": "bug-bite"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "kakuna",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 25,
+        "defense": 50,
+        "spAtk": 25,
+        "spDef": 25,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/14.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "harden"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "beedrill",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 90,
+        "defense": 40,
+        "spAtk": 45,
+        "spDef": 80,
+        "speed": 75
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/15.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "fury-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-sting"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "harden"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "pidgey",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 45,
+        "defense": 40,
+        "spAtk": 35,
+        "spDef": 35,
+        "speed": 56
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/16.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 5,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 12,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "pidgeotto",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 63,
+        "attack": 60,
+        "defense": 55,
+        "spAtk": 50,
+        "spDef": 50,
+        "speed": 71
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/17.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 12,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "pidgeot",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 83,
+        "attack": 80,
+        "defense": 75,
+        "spAtk": 70,
+        "spDef": 70,
+        "speed": 101
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/18.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "rattata",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 56,
+        "defense": 35,
+        "spAtk": 25,
+        "spDef": 35,
+        "speed": 72
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/19.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 7,
+          "moveId": "quick-attack"
+        },
+        {
+          "level": 13,
+          "moveId": "laser-focus"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "raticate",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 81,
+        "defense": 60,
+        "spAtk": 50,
+        "spDef": 70,
+        "speed": 97
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/20.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "swords-dance"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "spearow",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 60,
+        "defense": 30,
+        "spAtk": 31,
+        "spDef": 31,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/21.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 9,
+          "moveId": "leer"
+        },
+        {
+          "level": 15,
+          "moveId": "fury-attack"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "fearow",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 90,
+        "defense": 65,
+        "spAtk": 61,
+        "spDef": 61,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/22.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "ekans",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 60,
+        "defense": 44,
+        "spAtk": 40,
+        "spDef": 54,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 10,
+          "moveId": "poison-sting"
+        },
+        {
+          "level": 17,
+          "moveId": "bite"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "arbok",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 95,
+        "defense": 69,
+        "spAtk": 65,
+        "spDef": 79,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/24.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-sting"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "sucker-punch"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "pikachu",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 55,
+        "defense": 40,
+        "spAtk": 50,
+        "spDef": 50,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-shock"
+        },
+        {
+          "level": 1,
+          "moveId": "sweet-kiss"
+        },
+        {
+          "level": 1,
+          "moveId": "charm"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "raichu",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 90,
+        "defense": 55,
+        "spAtk": 90,
+        "spDef": 80,
+        "speed": 110
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/26.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "slam"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-shock"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "sandshrew",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 75,
+        "defense": 85,
+        "spAtk": 20,
+        "spDef": 30,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/27.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 6,
+          "moveId": "defense-curl"
+        },
+        {
+          "level": 10,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 17,
+          "moveId": "slash"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "sandslash",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 100,
+        "defense": 110,
+        "spAtk": 45,
+        "spDef": 55,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/28.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "defense-curl"
+        },
+        {
+          "level": 13,
+          "moveId": "rapid-spin"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "nidoran-f",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 47,
+        "defense": 52,
+        "spAtk": 40,
+        "spDef": 40,
+        "speed": 41
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/29.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 8,
+          "moveId": "scratch"
+        },
+        {
+          "level": 14,
+          "moveId": "poison-sting"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "nidorina",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 62,
+        "defense": 67,
+        "spAtk": 55,
+        "spDef": 55,
+        "speed": 56
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/30.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 14,
+          "moveId": "poison-sting"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "nidoqueen",
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 92,
+        "defense": 87,
+        "spAtk": 75,
+        "spDef": 85,
+        "speed": 76
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/31.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "body-slam"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "nidoran-m",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 46,
+        "attack": 57,
+        "defense": 40,
+        "spAtk": 40,
+        "spDef": 40,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/32.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 8,
+          "moveId": "horn-attack"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "nidorino",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 61,
+        "attack": 72,
+        "defense": 57,
+        "spAtk": 55,
+        "spDef": 55,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/33.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "nidoking",
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 81,
+        "attack": 102,
+        "defense": 77,
+        "spAtk": 85,
+        "spDef": 75,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/34.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "fury-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "thrash"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "clefairy",
+      "types": [
+        "fairy"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 45,
+        "defense": 48,
+        "spAtk": 60,
+        "spDef": 65,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/35.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "splash"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "clefable",
+      "types": [
+        "fairy"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "attack": 70,
+        "defense": 73,
+        "spAtk": 95,
+        "spDef": 90,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/36.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "double-slap"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "vulpix",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 38,
+        "attack": 41,
+        "defense": 40,
+        "spAtk": 50,
+        "spDef": 65,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/37.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        },
+        {
+          "level": 9,
+          "moveId": "nasty-plot"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "ninetales",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 73,
+        "attack": 76,
+        "defense": 75,
+        "spAtk": 81,
+        "spDef": 100,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/38.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "roar"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "jigglypuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "baseStats": {
+        "hp": 115,
+        "attack": 45,
+        "defense": 20,
+        "spAtk": 45,
+        "spDef": 25,
+        "speed": 20
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/39.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sing"
+        },
+        {
+          "level": 1,
+          "moveId": "sweet-kiss"
+        },
+        {
+          "level": 1,
+          "moveId": "charm"
+        },
+        {
+          "level": 1,
+          "moveId": "copycat"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "wigglytuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "baseStats": {
+        "hp": 140,
+        "attack": 70,
+        "defense": 45,
+        "spAtk": 85,
+        "spDef": 50,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/40.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "double-slap"
+        },
+        {
+          "level": 1,
+          "moveId": "sing"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "zubat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 45,
+        "defense": 35,
+        "spAtk": 30,
+        "spDef": 40,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/41.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "leech-life"
+        },
+        {
+          "level": 10,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 11,
+          "moveId": "astonish"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "golbat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 80,
+        "defense": 70,
+        "spAtk": 65,
+        "spDef": 75,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/42.gif",
+      "learnset": [
+        {
+          "level": 0,
+          "moveId": "crunch"
+        },
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "bite"
+        },
+        {
+          "level": 1,
+          "moveId": "absorb"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "oddish",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 50,
+        "defense": 55,
+        "spAtk": 75,
+        "spDef": 65,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/43.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        },
+        {
+          "level": 7,
+          "moveId": "sweet-scent"
+        },
+        {
+          "level": 15,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "gloom",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 70,
+        "spAtk": 85,
+        "spDef": 75,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/44.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-powder"
+        },
+        {
+          "level": 1,
+          "moveId": "stun-spore"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "vileplume",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 80,
+        "defense": 85,
+        "spAtk": 110,
+        "spDef": 90,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/45.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "acid"
+        },
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        },
+        {
+          "level": 1,
+          "moveId": "stun-spore"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "paras",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 70,
+        "defense": 55,
+        "spAtk": 45,
+        "spDef": 55,
+        "speed": 25
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/46.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 2,
+          "moveId": "sleep-powder"
+        },
+        {
+          "level": 11,
+          "moveId": "absorb"
+        },
+        {
+          "level": 13,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "parasect",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 95,
+        "defense": 80,
+        "spAtk": 60,
+        "spDef": 80,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/47.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "leech-seed"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "venonat",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 55,
+        "defense": 50,
+        "spAtk": 40,
+        "spDef": 55,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/48.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "foresight"
+        },
+        {
+          "level": 11,
+          "moveId": "supersonic"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "venomoth",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 65,
+        "defense": 60,
+        "spAtk": 90,
+        "spDef": 75,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/49.gif",
+      "learnset": [
+        {
+          "level": 0,
+          "moveId": "air-slash"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "diglett",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 10,
+        "attack": 55,
+        "defense": 25,
+        "spAtk": 35,
+        "spDef": 45,
+        "speed": 95
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/50.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 7,
+          "moveId": "astonish"
+        },
+        {
+          "level": 9,
+          "moveId": "magnitude"
+        },
+        {
+          "level": 12,
+          "moveId": "agility"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "dugtrio",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 100,
+        "defense": 50,
+        "spAtk": 50,
+        "spDef": 70,
+        "speed": 120
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/51.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "dig"
+        },
+        {
+          "level": 1,
+          "moveId": "agility"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "meowth",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 45,
+        "defense": 35,
+        "spAtk": 40,
+        "spDef": 40,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/52.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 12,
+          "moveId": "bite"
+        },
+        {
+          "level": 17,
+          "moveId": "pay-day"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "persian",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 70,
+        "defense": 60,
+        "spAtk": 65,
+        "spDef": 65,
+        "speed": 115
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/53.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "bite"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "hypnosis"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "psyduck",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 52,
+        "defense": 48,
+        "spAtk": 65,
+        "spDef": 50,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/54.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 1,
+          "moveId": "water-sport"
+        },
+        {
+          "level": 23,
+          "moveId": "screech"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "golduck",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 78,
+        "spAtk": 95,
+        "spDef": 80,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/55.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "mankey",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 80,
+        "defense": 35,
+        "spAtk": 35,
+        "spDef": 45,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/56.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "covet"
+        },
+        {
+          "level": 9,
+          "moveId": "low-kick"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "primeape",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 105,
+        "defense": 60,
+        "spAtk": 60,
+        "spDef": 70,
+        "speed": 95
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/57.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "karate-chop"
+        },
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "low-kick"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "growlithe",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 70,
+        "defense": 45,
+        "spAtk": 70,
+        "spDef": 50,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/58.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "bite"
+        },
+        {
+          "level": 1,
+          "moveId": "roar"
+        },
+        {
+          "level": 18,
+          "moveId": "ember"
+        },
+        {
+          "level": 19,
+          "moveId": "odor-sleuth"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "arcanine",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 110,
+        "defense": 80,
+        "spAtk": 100,
+        "spDef": 80,
+        "speed": 95
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/59.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "take-down"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "bite"
+        },
+        {
+          "level": 1,
+          "moveId": "roar"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "poliwag",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 50,
+        "defense": 40,
+        "spAtk": 40,
+        "spDef": 40,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/60.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 4,
+          "moveId": "pound"
+        },
+        {
+          "level": 16,
+          "moveId": "hypnosis"
+        },
+        {
+          "level": 19,
+          "moveId": "water-gun"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "poliwhirl",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 65,
+        "spAtk": 50,
+        "spDef": 50,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/61.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 1,
+          "moveId": "hypnosis"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "poliwrath",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 95,
+        "defense": 95,
+        "spAtk": 70,
+        "spDef": 90,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/62.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "double-slap"
+        },
+        {
+          "level": 1,
+          "moveId": "body-slam"
+        },
+        {
+          "level": 1,
+          "moveId": "mist"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "abra",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 25,
+        "attack": 20,
+        "defense": 15,
+        "spAtk": 105,
+        "spDef": 55,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/63.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "teleport"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "kadabra",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 35,
+        "defense": 30,
+        "spAtk": 120,
+        "spDef": 70,
+        "speed": 105
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/64.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "teleport"
+        },
+        {
+          "level": 1,
+          "moveId": "kinesis"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "alakazam",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 50,
+        "defense": 45,
+        "spAtk": 135,
+        "spDef": 95,
+        "speed": 120
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/65.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "teleport"
+        },
+        {
+          "level": 1,
+          "moveId": "barrier"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "machop",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 80,
+        "defense": 50,
+        "spAtk": 35,
+        "spDef": 35,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/66.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "karate-chop"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 13,
+          "moveId": "low-sweep"
+        },
+        {
+          "level": 18,
+          "moveId": "double-hit"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "machoke",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 70,
+        "spAtk": 50,
+        "spDef": 60,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/67.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "karate-chop"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "low-kick"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "machamp",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 130,
+        "defense": 80,
+        "spAtk": 65,
+        "spDef": 85,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/68.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "karate-chop"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "low-kick"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "bellsprout",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 75,
+        "defense": 35,
+        "spAtk": 70,
+        "spDef": 30,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/69.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "vine-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        },
+        {
+          "level": 13,
+          "moveId": "wrap"
+        },
+        {
+          "level": 15,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "weepinbell",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 90,
+        "defense": 50,
+        "spAtk": 85,
+        "spDef": 45,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/70.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "vine-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        },
+        {
+          "level": 15,
+          "moveId": "poison-powder"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "victreebel",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "spAtk": 100,
+        "spDef": 70,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/71.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "slam"
+        },
+        {
+          "level": 1,
+          "moveId": "vine-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "acid"
+        },
+        {
+          "level": 1,
+          "moveId": "growth"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "tentacool",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 40,
+        "defense": 35,
+        "spAtk": 50,
+        "spDef": 100,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/72.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "acid"
+        },
+        {
+          "level": 7,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 13,
+          "moveId": "wrap"
+        },
+        {
+          "level": 15,
+          "moveId": "toxic-spikes"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "tentacruel",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 70,
+        "defense": 65,
+        "spAtk": 80,
+        "spDef": 120,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/73.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 1,
+          "moveId": "acid"
+        },
+        {
+          "level": 1,
+          "moveId": "haze"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "geodude",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "spAtk": 30,
+        "spDef": 30,
+        "speed": 20
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/74.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 3,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 6,
+          "moveId": "mud-sport"
+        },
+        {
+          "level": 8,
+          "moveId": "rock-polish"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "graveler",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 95,
+        "defense": 115,
+        "spAtk": 45,
+        "spDef": 45,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/75.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "defense-curl"
+        },
+        {
+          "level": 1,
+          "moveId": "mud-sport"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "golem",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 130,
+        "spAtk": 55,
+        "spDef": 65,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/76.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "defense-curl"
+        },
+        {
+          "level": 1,
+          "moveId": "magnitude"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "ponyta",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 85,
+        "defense": 55,
+        "spAtk": 65,
+        "spDef": 65,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/77.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        },
+        {
+          "level": 9,
+          "moveId": "double-hit"
+        },
+        {
+          "level": 21,
+          "moveId": "flame-charge"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "rapidash",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 100,
+        "defense": 70,
+        "spAtk": 80,
+        "spDef": 80,
+        "speed": 105
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/78.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "stomp"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "slowpoke",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 65,
+        "defense": 65,
+        "spAtk": 40,
+        "spDef": 40,
+        "speed": 15
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/79.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "curse"
+        },
+        {
+          "level": 1,
+          "moveId": "yawn"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "slowbro",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "attack": 75,
+        "defense": 110,
+        "spAtk": 100,
+        "spDef": 80,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/80.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "stomp"
+        },
+        {
+          "level": 1,
+          "moveId": "headbutt"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "magnemite",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "baseStats": {
+        "hp": 25,
+        "attack": 35,
+        "defense": 70,
+        "spAtk": 95,
+        "spDef": 55,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/81.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "metal-sound"
+        },
+        {
+          "level": 21,
+          "moveId": "sonic-boom"
+        },
+        {
+          "level": 25,
+          "moveId": "thunder-shock"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "magneton",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 60,
+        "defense": 95,
+        "spAtk": 120,
+        "spDef": 70,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/82.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "sonic-boom"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-shock"
+        },
+        {
+          "level": 1,
+          "moveId": "metal-sound"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "farfetchd",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 52,
+        "attack": 90,
+        "defense": 55,
+        "spAtk": 58,
+        "spDef": 62,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/83.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-jab"
+        },
+        {
+          "level": 4,
+          "moveId": "focus-energy"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "doduo",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 85,
+        "defense": 45,
+        "spAtk": 35,
+        "spDef": 35,
+        "speed": 75
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/84.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 8,
+          "moveId": "leer"
+        },
+        {
+          "level": 9,
+          "moveId": "pursuit"
+        },
+        {
+          "level": 15,
+          "moveId": "wing-attack"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "dodrio",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 110,
+        "defense": 70,
+        "spAtk": 60,
+        "spDef": 60,
+        "speed": 110
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/85.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "fury-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "seel",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 45,
+        "defense": 55,
+        "spAtk": 45,
+        "spDef": 70,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/86.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "headbutt"
+        },
+        {
+          "level": 7,
+          "moveId": "charm"
+        },
+        {
+          "level": 7,
+          "moveId": "water-sport"
+        },
+        {
+          "level": 17,
+          "moveId": "ice-shard"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "dewgong",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 70,
+        "defense": 80,
+        "spAtk": 70,
+        "spDef": 95,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/87.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "headbutt"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "aurora-beam"
+        },
+        {
+          "level": 1,
+          "moveId": "fake-out"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "grimer",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 80,
+        "defense": 50,
+        "spAtk": 40,
+        "spDef": 50,
+        "speed": 25
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/88.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 18,
+          "moveId": "smog"
+        },
+        {
+          "level": 18,
+          "moveId": "mud-shot"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "muk",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 105,
+        "attack": 105,
+        "defense": 75,
+        "spAtk": 65,
+        "spDef": 100,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/89.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "haze"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-gas"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "shellder",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 65,
+        "defense": 100,
+        "spAtk": 45,
+        "spDef": 25,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/90.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "withdraw"
+        },
+        {
+          "level": 18,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 23,
+          "moveId": "clamp"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "name": "cloyster",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 95,
+        "defense": 180,
+        "spAtk": 85,
+        "spDef": 45,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/91.gif",
+      "learnset": [
+        {
+          "level": 0,
+          "moveId": "icicle-spear"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "twineedle"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "gastly",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 35,
+        "defense": 30,
+        "spAtk": 100,
+        "spDef": 35,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/92.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "night-shade"
+        },
+        {
+          "level": 1,
+          "moveId": "confuse-ray"
+        },
+        {
+          "level": 1,
+          "moveId": "lick"
+        },
+        {
+          "level": 7,
+          "moveId": "poison-gas"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "name": "haunter",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 50,
+        "defense": 45,
+        "spAtk": 115,
+        "spDef": 55,
+        "speed": 95
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/93.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "night-shade"
+        },
+        {
+          "level": 1,
+          "moveId": "confuse-ray"
+        },
+        {
+          "level": 1,
+          "moveId": "lick"
+        },
+        {
+          "level": 1,
+          "moveId": "smog"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "gengar",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 60,
+        "spAtk": 130,
+        "spDef": 75,
+        "speed": 110
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "night-shade"
+        },
+        {
+          "level": 1,
+          "moveId": "confuse-ray"
+        },
+        {
+          "level": 1,
+          "moveId": "haze"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "onix",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 45,
+        "defense": 160,
+        "spAtk": 30,
+        "spDef": 45,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/95.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        },
+        {
+          "level": 1,
+          "moveId": "mud-sport"
+        },
+        {
+          "level": 15,
+          "moveId": "bind"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "name": "drowzee",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 48,
+        "defense": 45,
+        "spAtk": 43,
+        "spDef": 90,
+        "speed": 42
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/96.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "hypnosis"
+        },
+        {
+          "level": 12,
+          "moveId": "disable"
+        },
+        {
+          "level": 17,
+          "moveId": "confusion"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "name": "hypno",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "attack": 73,
+        "defense": 70,
+        "spAtk": 73,
+        "spDef": 115,
+        "speed": 67
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/97.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "hypnosis"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "krabby",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 105,
+        "defense": 90,
+        "spAtk": 25,
+        "spDef": 25,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/98.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 1,
+          "moveId": "mud-sport"
+        },
+        {
+          "level": 20,
+          "moveId": "vice-grip"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "kingler",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 130,
+        "defense": 115,
+        "spAtk": 50,
+        "spDef": 50,
+        "speed": 75
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/99.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "vice-grip"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "agility"
+        },
+        {
+          "level": 1,
+          "moveId": "amnesia"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "name": "voltorb",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 30,
+        "defense": 50,
+        "spAtk": 55,
+        "spDef": 55,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/100.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        },
+        {
+          "level": 1,
+          "moveId": "charge"
+        },
+        {
+          "level": 9,
+          "moveId": "thunder-shock"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "name": "electrode",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 50,
+        "defense": 70,
+        "spAtk": 80,
+        "spDef": 80,
+        "speed": 150
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/101.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "sonic-boom"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-shock"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "exeggcute",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 40,
+        "defense": 80,
+        "spAtk": 60,
+        "spDef": 45,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/102.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "hypnosis"
+        },
+        {
+          "level": 1,
+          "moveId": "barrage"
+        },
+        {
+          "level": 1,
+          "moveId": "uproar"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "exeggutor",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "attack": 95,
+        "defense": 85,
+        "spAtk": 125,
+        "spDef": 75,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/103.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "leech-seed"
+        },
+        {
+          "level": 1,
+          "moveId": "stun-spore"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "cubone",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 50,
+        "defense": 95,
+        "spAtk": 40,
+        "spDef": 50,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/104.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "bone-club"
+        },
+        {
+          "level": 13,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 18,
+          "moveId": "headbutt"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "name": "marowak",
+      "types": [
+        "ground"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 80,
+        "defense": 110,
+        "spAtk": 50,
+        "spDef": 80,
+        "speed": 45
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/105.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "name": "hitmonlee",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 120,
+        "defense": 53,
+        "spAtk": 35,
+        "spDef": 110,
+        "speed": 87
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/106.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "double-kick"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "meditate"
+        },
+        {
+          "level": 1,
+          "moveId": "fake-out"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "name": "hitmonchan",
+      "types": [
+        "fighting"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "attack": 105,
+        "defense": 79,
+        "spAtk": 35,
+        "spDef": 110,
+        "speed": 76
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/107.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "comet-punch"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "agility"
+        },
+        {
+          "level": 1,
+          "moveId": "fake-out"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "name": "lickitung",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 55,
+        "defense": 75,
+        "spAtk": 60,
+        "spDef": 75,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/108.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 1,
+          "moveId": "lick"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "name": "koffing",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 65,
+        "defense": 95,
+        "spAtk": 60,
+        "spDef": 45,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/109.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "smog"
+        },
+        {
+          "level": 1,
+          "moveId": "poison-gas"
+        },
+        {
+          "level": 15,
+          "moveId": "assurance"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "weezing",
+      "types": [
+        "poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 90,
+        "defense": 120,
+        "spAtk": 85,
+        "spDef": 70,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/110.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "psybeam"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        },
+        {
+          "level": 1,
+          "moveId": "smog"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "rhyhorn",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 85,
+        "defense": 95,
+        "spAtk": 30,
+        "spDef": 30,
+        "speed": 25
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/111.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 13,
+          "moveId": "smack-down"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "name": "rhydon",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "baseStats": {
+        "hp": 105,
+        "attack": 130,
+        "defense": 120,
+        "spAtk": 45,
+        "spDef": 45,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/112.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "stomp"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "fury-attack"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "name": "chansey",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 250,
+        "attack": 5,
+        "defense": 5,
+        "spAtk": 35,
+        "spDef": 105,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/113.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "double-slap"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "name": "tangela",
+      "types": [
+        "grass"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 55,
+        "defense": 115,
+        "spAtk": 100,
+        "spDef": 40,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/114.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "bind"
+        },
+        {
+          "level": 1,
+          "moveId": "constrict"
+        },
+        {
+          "level": 1,
+          "moveId": "ingrain"
+        },
+        {
+          "level": 15,
+          "moveId": "acid-spray"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "kangaskhan",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 105,
+        "attack": 95,
+        "defense": 80,
+        "spAtk": 40,
+        "spDef": 80,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/115.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "comet-punch"
+        },
+        {
+          "level": 1,
+          "moveId": "rage"
+        },
+        {
+          "level": 4,
+          "moveId": "growl"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "horsea",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 40,
+        "defense": 70,
+        "spAtk": 70,
+        "spDef": 25,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/116.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 14,
+          "moveId": "focus-energy"
+        },
+        {
+          "level": 19,
+          "moveId": "smokescreen"
+        },
+        {
+          "level": 24,
+          "moveId": "leer"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "name": "seadra",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 65,
+        "defense": 95,
+        "spAtk": 95,
+        "spDef": 45,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/117.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "smokescreen"
+        },
+        {
+          "level": 1,
+          "moveId": "bubble"
+        },
+        {
+          "level": 1,
+          "moveId": "clear-smog"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "name": "goldeen",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "attack": 67,
+        "defense": 60,
+        "spAtk": 35,
+        "spDef": 50,
+        "speed": 63
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/118.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "water-sport"
+        },
+        {
+          "level": 10,
+          "moveId": "quick-attack"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "name": "seaking",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 92,
+        "defense": 65,
+        "spAtk": 65,
+        "spDef": 80,
+        "speed": 68
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/119.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tail-whip"
+        },
+        {
+          "level": 1,
+          "moveId": "supersonic"
+        },
+        {
+          "level": 1,
+          "moveId": "psybeam"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "name": "staryu",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 45,
+        "defense": 55,
+        "spAtk": 70,
+        "spDef": 55,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/120.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 13,
+          "moveId": "rapid-spin"
+        },
+        {
+          "level": 17,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 19,
+          "moveId": "camouflage"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "name": "starmie",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 75,
+        "defense": 85,
+        "spAtk": 100,
+        "spDef": 85,
+        "speed": 115
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/121.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 1,
+          "moveId": "hydro-pump"
+        },
+        {
+          "level": 1,
+          "moveId": "psybeam"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "name": "mr-mime",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "attack": 45,
+        "defense": 65,
+        "spAtk": 100,
+        "spDef": 120,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/122.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "barrier"
+        },
+        {
+          "level": 1,
+          "moveId": "power-swap"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "name": "scyther",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 110,
+        "defense": 80,
+        "spAtk": 55,
+        "spDef": 80,
+        "speed": 105
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/123.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "quick-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "vacuum-wave"
+        },
+        {
+          "level": 12,
+          "moveId": "pursuit"
+        },
+        {
+          "level": 17,
+          "moveId": "leer"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "name": "jynx",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 50,
+        "defense": 35,
+        "spAtk": 115,
+        "spDef": 95,
+        "speed": 95
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/124.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "lovely-kiss"
+        },
+        {
+          "level": 1,
+          "moveId": "powder-snow"
+        },
+        {
+          "level": 1,
+          "moveId": "sweet-kiss"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "name": "electabuzz",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 83,
+        "defense": 57,
+        "spAtk": 95,
+        "spDef": 85,
+        "speed": 105
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/125.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "quick-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "charge"
+        },
+        {
+          "level": 10,
+          "moveId": "low-kick"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "name": "magmar",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 95,
+        "defense": 57,
+        "spAtk": 100,
+        "spDef": 85,
+        "speed": 93
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/126.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "ember"
+        },
+        {
+          "level": 6,
+          "moveId": "tackle"
+        },
+        {
+          "level": 16,
+          "moveId": "flame-wheel"
+        },
+        {
+          "level": 16,
+          "moveId": "feint-attack"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "name": "pinsir",
+      "types": [
+        "bug"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 125,
+        "defense": 100,
+        "spAtk": 55,
+        "spDef": 70,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/127.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "vice-grip"
+        },
+        {
+          "level": 21,
+          "moveId": "bind"
+        },
+        {
+          "level": 22,
+          "moveId": "double-hit"
+        },
+        {
+          "level": 25,
+          "moveId": "seismic-toss"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "name": "tauros",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 100,
+        "defense": 95,
+        "spAtk": 40,
+        "spDef": 70,
+        "speed": 110
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/128.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 13,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 15,
+          "moveId": "assurance"
+        },
+        {
+          "level": 19,
+          "moveId": "scary-face"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "name": "magikarp",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 20,
+        "attack": 10,
+        "defense": 55,
+        "spAtk": 15,
+        "spDef": 20,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/129.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "splash"
+        },
+        {
+          "level": 15,
+          "moveId": "tackle"
+        },
+        {
+          "level": 30,
+          "moveId": "flail"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "name": "gyarados",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "attack": 125,
+        "defense": 79,
+        "spAtk": 60,
+        "spDef": 100,
+        "speed": 81
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/130.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "bind"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "thrash"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "name": "lapras",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "baseStats": {
+        "hp": 130,
+        "attack": 85,
+        "defense": 80,
+        "spAtk": 85,
+        "spDef": 95,
+        "speed": 60
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/131.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 10,
+          "moveId": "ice-shard"
+        },
+        {
+          "level": 15,
+          "moveId": "life-dew"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "name": "ditto",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 48,
+        "attack": 48,
+        "defense": 48,
+        "spAtk": 48,
+        "spDef": 48,
+        "speed": 48
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/132.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "transform"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "name": "eevee",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "attack": 55,
+        "defense": 50,
+        "spAtk": 45,
+        "spDef": 65,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "helping-hand"
+        },
+        {
+          "level": 9,
+          "moveId": "baby-doll-eyes"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "name": "vaporeon",
+      "types": [
+        "water"
+      ],
+      "baseStats": {
+        "hp": 130,
+        "attack": 65,
+        "defense": 60,
+        "spAtk": 110,
+        "spDef": 95,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/134.gif",
+      "learnset": [
+        {
+          "level": 0,
+          "moveId": "bubble"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "name": "jolteon",
+      "types": [
+        "electric"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 60,
+        "spAtk": 110,
+        "spDef": 95,
+        "speed": 130
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/135.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "bite"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "name": "flareon",
+      "types": [
+        "fire"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 130,
+        "defense": 60,
+        "spAtk": 95,
+        "spDef": 110,
+        "speed": 65
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/136.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "growl"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "name": "porygon",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "attack": 60,
+        "defense": 70,
+        "spAtk": 85,
+        "spDef": 75,
+        "speed": 40
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/137.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "sharpen"
+        },
+        {
+          "level": 1,
+          "moveId": "conversion"
+        },
+        {
+          "level": 1,
+          "moveId": "conversion-2"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "name": "omanyte",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "attack": 40,
+        "defense": 100,
+        "spAtk": 90,
+        "spDef": 55,
+        "speed": 35
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/138.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "water-gun"
+        },
+        {
+          "level": 1,
+          "moveId": "withdraw"
+        },
+        {
+          "level": 1,
+          "moveId": "constrict"
+        },
+        {
+          "level": 10,
+          "moveId": "sand-attack"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "name": "omastar",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "attack": 60,
+        "defense": 125,
+        "spAtk": 115,
+        "spDef": 70,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/139.gif",
+      "learnset": [
+        {
+          "level": 0,
+          "moveId": "crunch"
+        },
+        {
+          "level": 1,
+          "moveId": "sand-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "horn-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "bite"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "name": "kabuto",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "attack": 80,
+        "defense": 90,
+        "spAtk": 55,
+        "spDef": 45,
+        "speed": 55
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/140.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "harden"
+        },
+        {
+          "level": 25,
+          "moveId": "mud-shot"
+        },
+        {
+          "level": 28,
+          "moveId": "sand-attack"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "name": "kabutops",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "attack": 115,
+        "defense": 105,
+        "spAtk": 65,
+        "spDef": 70,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/141.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "scratch"
+        },
+        {
+          "level": 1,
+          "moveId": "absorb"
+        },
+        {
+          "level": 1,
+          "moveId": "screech"
+        },
+        {
+          "level": 1,
+          "moveId": "harden"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "name": "aerodactyl",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "spAtk": 60,
+        "spDef": 75,
+        "speed": 130
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/142.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wing-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "agility"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-fang"
+        },
+        {
+          "level": 1,
+          "moveId": "ice-fang"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "name": "snorlax",
+      "types": [
+        "normal"
+      ],
+      "baseStats": {
+        "hp": 160,
+        "attack": 110,
+        "defense": 65,
+        "spAtk": 65,
+        "spDef": 110,
+        "speed": 30
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "headbutt"
+        },
+        {
+          "level": 1,
+          "moveId": "tackle"
+        },
+        {
+          "level": 1,
+          "moveId": "amnesia"
+        },
+        {
+          "level": 1,
+          "moveId": "rest"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "name": "articuno",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 85,
+        "defense": 100,
+        "spAtk": 95,
+        "spDef": 125,
+        "speed": 85
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/144.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "ice-beam"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "powder-snow"
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "name": "zapdos",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 90,
+        "defense": 85,
+        "spAtk": 125,
+        "spDef": 90,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/145.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "peck"
+        },
+        {
+          "level": 1,
+          "moveId": "drill-peck"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-shock"
+        },
+        {
+          "level": 16,
+          "moveId": "leer"
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "name": "moltres",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "attack": 100,
+        "defense": 90,
+        "spAtk": 125,
+        "spDef": 85,
+        "speed": 90
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/146.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "gust"
+        },
+        {
+          "level": 1,
+          "moveId": "wing-attack"
+        },
+        {
+          "level": 1,
+          "moveId": "ember"
+        },
+        {
+          "level": 1,
+          "moveId": "peck"
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "name": "dratini",
+      "types": [
+        "dragon"
+      ],
+      "baseStats": {
+        "hp": 41,
+        "attack": 64,
+        "defense": 45,
+        "spAtk": 50,
+        "spDef": 50,
+        "speed": 50
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/147.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 10,
+          "moveId": "thunder-wave"
+        },
+        {
+          "level": 15,
+          "moveId": "twister"
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "name": "dragonair",
+      "types": [
+        "dragon"
+      ],
+      "baseStats": {
+        "hp": 61,
+        "attack": 84,
+        "defense": 65,
+        "spAtk": 70,
+        "spDef": 70,
+        "speed": 70
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/148.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-wave"
+        },
+        {
+          "level": 1,
+          "moveId": "twister"
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "name": "dragonite",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "attack": 134,
+        "defense": 95,
+        "spAtk": 100,
+        "spDef": 100,
+        "speed": 80
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "wrap"
+        },
+        {
+          "level": 1,
+          "moveId": "leer"
+        },
+        {
+          "level": 1,
+          "moveId": "mist"
+        },
+        {
+          "level": 1,
+          "moveId": "thunder-wave"
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "name": "mewtwo",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 106,
+        "attack": 110,
+        "defense": 90,
+        "spAtk": 154,
+        "spDef": 90,
+        "speed": 130
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "disable"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "psychic"
+        },
+        {
+          "level": 1,
+          "moveId": "confuse-ray"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "name": "mew",
+      "types": [
+        "psychic"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "attack": 100,
+        "defense": 100,
+        "spAtk": 100,
+        "spDef": 100,
+        "speed": 100
+      },
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/151.gif",
+      "learnset": [
+        {
+          "level": 1,
+          "moveId": "pound"
+        },
+        {
+          "level": 1,
+          "moveId": "confusion"
+        },
+        {
+          "level": 1,
+          "moveId": "reflect-type"
+        },
+        {
+          "level": 10,
+          "moveId": "transform"
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": "tackle",
+      "name": "Tackle",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "growl",
+      "name": "Growl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "leech-seed",
+      "name": "Leech Seed",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 90,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "vine-whip",
+      "name": "Vine Whip",
+      "type": "grass",
+      "power": 45,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "scratch",
+      "name": "Scratch",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "type": "fire",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "special"
+    },
+    {
+      "id": "smokescreen",
+      "name": "Smokescreen",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "leer",
+      "name": "Leer",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "tail-whip",
+      "name": "Tail Whip",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "bubble",
+      "name": "Bubble",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "special"
+    },
+    {
+      "id": "water-gun",
+      "name": "Water Gun",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "special"
+    },
+    {
+      "id": "string-shot",
+      "name": "String Shot",
+      "type": "bug",
+      "power": 40,
+      "accuracy": 95,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "bug-bite",
+      "name": "Bug Bite",
+      "type": "bug",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "harden",
+      "name": "Harden",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "confusion",
+      "name": "Confusion",
+      "type": "psychic",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "special"
+    },
+    {
+      "id": "poison-powder",
+      "name": "Poison Powder",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 75,
+      "ppMax": 35,
+      "category": "status"
+    },
+    {
+      "id": "poison-sting",
+      "name": "Poison Sting",
+      "type": "poison",
+      "power": 15,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "fury-attack",
+      "name": "Fury Attack",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "peck",
+      "name": "Peck",
+      "type": "flying",
+      "power": 35,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "gust",
+      "name": "Gust",
+      "type": "flying",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "special"
+    },
+    {
+      "id": "sand-attack",
+      "name": "Sand Attack",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "quick-attack",
+      "name": "Quick Attack",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "laser-focus",
+      "name": "Laser Focus",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "swords-dance",
+      "name": "Swords Dance",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "wrap",
+      "name": "Wrap",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 90,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "bite",
+      "name": "Bite",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "sucker-punch",
+      "name": "Sucker Punch",
+      "type": "dark",
+      "power": 70,
+      "accuracy": 100,
+      "ppMax": 5,
+      "category": "physical"
+    },
+    {
+      "id": "thunder-shock",
+      "name": "Thunder Shock",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "special"
+    },
+    {
+      "id": "sweet-kiss",
+      "name": "Sweet Kiss",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 75,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "charm",
+      "name": "Charm",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "slam",
+      "name": "Slam",
+      "type": "normal",
+      "power": 80,
+      "accuracy": 75,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "defense-curl",
+      "name": "Defense Curl",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "slash",
+      "name": "Slash",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "rapid-spin",
+      "name": "Rapid Spin",
+      "type": "normal",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "physical"
+    },
+    {
+      "id": "body-slam",
+      "name": "Body Slam",
+      "type": "normal",
+      "power": 85,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "horn-attack",
+      "name": "Horn Attack",
+      "type": "normal",
+      "power": 65,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "thrash",
+      "name": "Thrash",
+      "type": "normal",
+      "power": 120,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "pound",
+      "name": "Pound",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "double-slap",
+      "name": "Double Slap",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "nasty-plot",
+      "name": "Nasty Plot",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "roar",
+      "name": "Roar",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "disable",
+      "name": "Disable",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "sing",
+      "name": "Sing",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 55,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "copycat",
+      "name": "Copycat",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "absorb",
+      "name": "Absorb",
+      "type": "grass",
+      "power": 20,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "special"
+    },
+    {
+      "id": "leech-life",
+      "name": "Leech Life",
+      "type": "bug",
+      "power": 80,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "supersonic",
+      "name": "Supersonic",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 55,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "astonish",
+      "name": "Astonish",
+      "type": "ghost",
+      "power": 30,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "type": "dark",
+      "power": 80,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "sweet-scent",
+      "name": "Sweet Scent",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "stun-spore",
+      "name": "Stun Spore",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 75,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "acid",
+      "name": "Acid",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "special"
+    },
+    {
+      "id": "sleep-powder",
+      "name": "Sleep Powder",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 75,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "foresight",
+      "name": "Foresight",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "air-slash",
+      "name": "Air Slash",
+      "type": "flying",
+      "power": 75,
+      "accuracy": 95,
+      "ppMax": 15,
+      "category": "special"
+    },
+    {
+      "id": "magnitude",
+      "name": "Magnitude",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "agility",
+      "name": "Agility",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "dig",
+      "name": "Dig",
+      "type": "ground",
+      "power": 80,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "pay-day",
+      "name": "Pay Day",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "hypnosis",
+      "name": "Hypnosis",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 60,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "water-sport",
+      "name": "Water Sport",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "screech",
+      "name": "Screech",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 85,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "covet",
+      "name": "Covet",
+      "type": "normal",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "low-kick",
+      "name": "Low Kick",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "karate-chop",
+      "name": "Karate Chop",
+      "type": "fighting",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "odor-sleuth",
+      "name": "Odor Sleuth",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "take-down",
+      "name": "Take Down",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 85,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "teleport",
+      "name": "Teleport",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "kinesis",
+      "name": "Kinesis",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 80,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "barrier",
+      "name": "Barrier",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "low-sweep",
+      "name": "Low Sweep",
+      "type": "fighting",
+      "power": 65,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "double-hit",
+      "name": "Double Hit",
+      "type": "normal",
+      "power": 35,
+      "accuracy": 90,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "toxic-spikes",
+      "name": "Toxic Spikes",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "mud-sport",
+      "name": "Mud Sport",
+      "type": "ground",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "status"
+    },
+    {
+      "id": "rock-polish",
+      "name": "Rock Polish",
+      "type": "rock",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "flame-charge",
+      "name": "Flame Charge",
+      "type": "fire",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "stomp",
+      "name": "Stomp",
+      "type": "normal",
+      "power": 65,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "curse",
+      "name": "Curse",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "yawn",
+      "name": "Yawn",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "headbutt",
+      "name": "Headbutt",
+      "type": "normal",
+      "power": 70,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "metal-sound",
+      "name": "Metal Sound",
+      "type": "steel",
+      "power": 40,
+      "accuracy": 85,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "sonic-boom",
+      "name": "Sonic Boom",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 90,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "poison-jab",
+      "name": "Poison Jab",
+      "type": "poison",
+      "power": 80,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "focus-energy",
+      "name": "Focus Energy",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "pursuit",
+      "name": "Pursuit",
+      "type": "dark",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "wing-attack",
+      "name": "Wing Attack",
+      "type": "flying",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "ice-shard",
+      "name": "Ice Shard",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "aurora-beam",
+      "name": "Aurora Beam",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "fake-out",
+      "name": "Fake Out",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "smog",
+      "name": "Smog",
+      "type": "poison",
+      "power": 30,
+      "accuracy": 70,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "mud-shot",
+      "name": "Mud Shot",
+      "type": "ground",
+      "power": 55,
+      "accuracy": 95,
+      "ppMax": 15,
+      "category": "special"
+    },
+    {
+      "id": "poison-gas",
+      "name": "Poison Gas",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 90,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "withdraw",
+      "name": "Withdraw",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "clamp",
+      "name": "Clamp",
+      "type": "water",
+      "power": 35,
+      "accuracy": 85,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "icicle-spear",
+      "name": "Icicle Spear",
+      "type": "ice",
+      "power": 25,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "twineedle",
+      "name": "Twineedle",
+      "type": "bug",
+      "power": 25,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "night-shade",
+      "name": "Night Shade",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "special"
+    },
+    {
+      "id": "confuse-ray",
+      "name": "Confuse Ray",
+      "type": "ghost",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "lick",
+      "name": "Lick",
+      "type": "ghost",
+      "power": 30,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "bind",
+      "name": "Bind",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "vice-grip",
+      "name": "Vise Grip",
+      "type": "normal",
+      "power": 55,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "amnesia",
+      "name": "Amnesia",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "barrage",
+      "name": "Barrage",
+      "type": "normal",
+      "power": 15,
+      "accuracy": 85,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "uproar",
+      "name": "Uproar",
+      "type": "normal",
+      "power": 90,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "special"
+    },
+    {
+      "id": "bone-club",
+      "name": "Bone Club",
+      "type": "ground",
+      "power": 65,
+      "accuracy": 85,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "double-kick",
+      "name": "Double Kick",
+      "type": "fighting",
+      "power": 30,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "physical"
+    },
+    {
+      "id": "meditate",
+      "name": "Meditate",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 40,
+      "category": "status"
+    },
+    {
+      "id": "comet-punch",
+      "name": "Comet Punch",
+      "type": "normal",
+      "power": 18,
+      "accuracy": 85,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "assurance",
+      "name": "Assurance",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "physical"
+    },
+    {
+      "id": "psybeam",
+      "name": "Psybeam",
+      "type": "psychic",
+      "power": 65,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "smack-down",
+      "name": "Smack Down",
+      "type": "rock",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "constrict",
+      "name": "Constrict",
+      "type": "normal",
+      "power": 10,
+      "accuracy": 100,
+      "ppMax": 35,
+      "category": "physical"
+    },
+    {
+      "id": "ingrain",
+      "name": "Ingrain",
+      "type": "grass",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "acid-spray",
+      "name": "Acid Spray",
+      "type": "poison",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "rage",
+      "name": "Rage",
+      "type": "normal",
+      "power": 20,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "clear-smog",
+      "name": "Clear Smog",
+      "type": "poison",
+      "power": 50,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "special"
+    },
+    {
+      "id": "camouflage",
+      "name": "Camouflage",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "hydro-pump",
+      "name": "Hydro Pump",
+      "type": "water",
+      "power": 110,
+      "accuracy": 80,
+      "ppMax": 5,
+      "category": "special"
+    },
+    {
+      "id": "power-swap",
+      "name": "Power Swap",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "vacuum-wave",
+      "name": "Vacuum Wave",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "special"
+    },
+    {
+      "id": "lovely-kiss",
+      "name": "Lovely Kiss",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 75,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "powder-snow",
+      "name": "Powder Snow",
+      "type": "ice",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "special"
+    },
+    {
+      "id": "flame-wheel",
+      "name": "Flame Wheel",
+      "type": "fire",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 25,
+      "category": "physical"
+    },
+    {
+      "id": "feint-attack",
+      "name": "Feint Attack",
+      "type": "dark",
+      "power": 60,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "seismic-toss",
+      "name": "Seismic Toss",
+      "type": "fighting",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "scary-face",
+      "name": "Scary Face",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "flail",
+      "name": "Flail",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "life-dew",
+      "name": "Life Dew",
+      "type": "water",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "transform",
+      "name": "Transform",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "status"
+    },
+    {
+      "id": "helping-hand",
+      "name": "Helping Hand",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "baby-doll-eyes",
+      "name": "Baby-Doll Eyes",
+      "type": "fairy",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "sharpen",
+      "name": "Sharpen",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "conversion",
+      "name": "Conversion",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "conversion-2",
+      "name": "Conversion 2",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 30,
+      "category": "status"
+    },
+    {
+      "id": "thunder-fang",
+      "name": "Thunder Fang",
+      "type": "electric",
+      "power": 65,
+      "accuracy": 95,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "ice-fang",
+      "name": "Ice Fang",
+      "type": "ice",
+      "power": 65,
+      "accuracy": 95,
+      "ppMax": 15,
+      "category": "physical"
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "type": "psychic",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 5,
+      "category": "status"
+    },
+    {
+      "id": "ice-beam",
+      "name": "Ice Beam",
+      "type": "ice",
+      "power": 90,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "special"
+    },
+    {
+      "id": "drill-peck",
+      "name": "Drill Peck",
+      "type": "flying",
+      "power": 80,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "physical"
+    },
+    {
+      "id": "thunder-wave",
+      "name": "Thunder Wave",
+      "type": "electric",
+      "power": 40,
+      "accuracy": 90,
+      "ppMax": 20,
+      "category": "status"
+    },
+    {
+      "id": "twister",
+      "name": "Twister",
+      "type": "dragon",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 20,
+      "category": "special"
+    },
+    {
+      "id": "psychic",
+      "name": "Psychic",
+      "type": "psychic",
+      "power": 90,
+      "accuracy": 100,
+      "ppMax": 10,
+      "category": "special"
+    },
+    {
+      "id": "reflect-type",
+      "name": "Reflect Type",
+      "type": "normal",
+      "power": 40,
+      "accuracy": 100,
+      "ppMax": 15,
+      "category": "status"
+    }
+  ]
+}

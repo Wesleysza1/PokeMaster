@@ -1,0 +1,7 @@
+- Criar lider de ginasio real, por exemplo "brock" com seus pokemons predefinidos "geodude" e "onix", level e etc.
+
+- implementar ganho de moves e substituição de moves antigos por novos, se for a opção do jogador
+
+- Implementar "equipe" na batalha, o jogador leva a equipe toda para a batalha, se o primeiro pokemon morre o proximo assume e a vida do pokemon rival segue a mesma, pokemon desmaiado segue desmaiado ate visitar centro pokemon
+
+- treinadores podem ter mais de um pokemon e seguem a mesma logica de time acima
